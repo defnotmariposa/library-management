@@ -1,0 +1,319 @@
+/* =========================================
+   MOONSHELF MODERN ABOUT PAGE
+   Theme: Premium, Narrative, Warm
+   Colors: #C28E8E (Rose), #A17C6B (Leather), #4E3629 (Coffee)
+   ========================================= */
+
+/* --- OVERRIDES & UTILITIES --- */
+.bg-gradient-moon {
+    background: linear-gradient(135deg, #4E3629 0%, #2C3E50 100%);
+}
+
+.text-moon-primary {
+    color: #C28E8E !important;
+}
+
+.text-moon-secondary {
+    color: #A17C6B !important;
+}
+
+/* --- IMMERSIVE HERO --- */
+.hero-section {
+    position: relative;
+    background: url('../img/library-hero.jpg'), linear-gradient(rgba(44, 62, 80, 0.9), rgba(78, 54, 41, 0.9));
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 8rem 0 6rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    border-radius: 0 0 50px 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeDown 1s forwards;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 300;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0;
+    animation: fadeUp 1s forwards 0.3s;
+}
+
+/* --- STATS CARDS (Floating) --- */
+.stats-row {
+    margin-top: -80px;
+    /* Overlap Hero */
+    margin-bottom: 3rem;
+}
+
+.stat-card-glass {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    border-bottom: 4px solid #C28E8E;
+}
+
+.stat-card-glass:hover {
+    transform: translateY(-10px);
+}
+
+.stat-icon {
+    font-size: 2.5rem;
+    color: #A17C6B;
+    margin-bottom: 1rem;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #2C3E50;
+    line-height: 1;
+}
+
+.stat-label {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    color: #858796;
+    margin-top: 0.5rem;
+    display: block;
+}
+
+/* --- MISSION (Split Layout) --- */
+.mission-section {
+    padding: 4rem 0;
+}
+
+.mission-img {
+    border-radius: 20px;
+    box-shadow: 20px 20px 0 #F0E6DD;
+    width: 100%;
+    height: auto;
+}
+
+.mission-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 3rem;
+}
+
+.section-label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #C28E8E;
+    margin-bottom: 1rem;
+}
+
+.section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #4E3629;
+    margin-bottom: 1.5rem;
+}
+
+/* --- TIMELINE --- */
+.timeline-section {
+    background: #FAF7F2;
+    padding: 5rem 0;
+    position: relative;
+}
+
+.timeline {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background-color: #C28E8E;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+    border-radius: 2px;
+}
+
+.timeline-container {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+}
+
+.timeline-container::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    right: -10px;
+    background-color: white;
+    border: 4px solid #A17C6B;
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-left {
+    left: 0;
+}
+
+.timeline-right {
+    left: 50%;
+}
+
+.timeline-left::before {
+    content: " ";
+    height: 0;
+    position: absolute;
+    top: 22px;
+    width: 0;
+    z-index: 1;
+    right: 30px;
+    border: medium solid white;
+    border-width: 10px 0 10px 10px;
+    border-color: transparent transparent transparent white;
+}
+
+.timeline-right::before {
+    content: " ";
+    height: 0;
+    position: absolute;
+    top: 22px;
+    width: 0;
+    z-index: 1;
+    left: 30px;
+    border: medium solid white;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent white transparent transparent;
+}
+
+.timeline-right::after {
+    left: -10px;
+}
+
+.timeline-content {
+    padding: 20px 30px;
+    background-color: white;
+    position: relative;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* --- TEAM SECTION --- */
+.team-section {
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.team-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #eee;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-color: #C28E8E;
+}
+
+.team-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+    object-fit: cover;
+    border: 4px solid #FAF7F2;
+}
+
+.team-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #4E3629;
+    margin-bottom: 0.25rem;
+}
+
+.team-role {
+    font-size: 0.9rem;
+    color: #A17C6B;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Timeline */
+@media screen and (max-width: 600px) {
+    .timeline::after {
+        left: 31px;
+    }
+
+    .timeline-container {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+
+    .timeline-container::before {
+        left: 60px;
+        border: medium solid white;
+        border-width: 10px 10px 10px 0;
+        border-color: transparent white transparent transparent;
+    }
+
+    .timeline-left::after,
+    .timeline-right::after {
+        left: 21px;
+    }
+
+    .timeline-right {
+        left: 0%;
+    }
+}

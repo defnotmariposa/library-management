@@ -1,0 +1,7 @@
+document.getElementById("reservationForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    alert("Reservation submitted successfully.");
+
+    this.reset();
+});

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Non-Fiction - Moonshelf</title>
+
+    <!-- Custom fonts for this template-->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <!-- Custom styles for this template-->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <link href="css/index.css" rel="stylesheet">
+
+</head>
+
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+                <div class="sidebar-brand-icon">
+                    <img src="img/lineup.png" class="img-fluid sidebar-logo" style="max-height: 40px;">
+                </div>
+            </a>
+
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Home -->
+            <li class="nav-item active">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+            </li>
+
+            <!-- Divider -->
+            <hr class="sidebar-divider">
+
+
+            <!-- Nav Item - Book Categories Collapse Menu -->
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="categories.html" data-toggle="collapse"
+                    data-target="#bookCategories">
+                    <i class="fas fa-book"></i>
+                    <span>Book Categories</span>
+                </a>
+                <div id="bookCategories" class="collapse">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="fiction.html">Fiction</a>
+                        <a class="collapse-item active" href="non-fiction.html">Non-Fiction</a>
+                        <a class="collapse-item" href="children.html">Children</a>
+                    </div>
+            </li>
+
+            <!-- Nav Item - Locations Collapse Menu -->
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="locations.html" data-toggle="collapse" data-target="#locations"
+                    aria-expanded="true" aria-controls="collapseUtilities">
+                    <i class="fas fa-fw fa-globe"></i>
+                    <span>Location</span>
+                </a>
+
+                <div id="locations" class="collapse">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="location-pj.html">Petaling Jaya</a>
+                        <a class="collapse-item" href="location-cyberjaya.html">Tamarind Square</a>
+                        <a class="collapse-item" href="location-mytown.html">MyTown</a>
+                    </div>
+                </div>
+            </li>
+
+
+            <!-- Nav Item - Aboutus Collapse Menu -->
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">
+                    <i class="fas fa-fw fa-folder"></i>
+                    <span>About Us</span>
+                </a>
+            </li>
+
+            <!-- Nav Item - Reservation Form Collapse Menu -->
+            <li class="nav-item">
+                <a class="nav-link" href="reservation.html">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Reservation Form</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider">
+
+            <!-- Authentication -->
+            <div class="sidebar-heading">
+                Account
+            </div>
+
+            <li class="nav-item">
+                <a class="nav-link" href="login.html">
+                    <i class="fas fa-sign-in-alt"></i>
+                    <span>Login</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="register.html">
+                    <i class="fas fa-user-plus"></i>
+                    <span>Register</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="forgot-password.html">
+                    <i class="fas fa-unlock-alt"></i>
+                    <span>Forgot Password</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider d-none d-md-block">
+
+            <!-- Toggle -->
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+
+        </ul>
+        <!-- End Sidebar -->
+
+        <!-- TTTTTTTTOOOOOOOOPPPPPPBBBBAAAAARRRRRRRR -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <!-- Topbar -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 shadow">
+
+                    <!-- Sidebar Toggle (Topbar) -->
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
+                        <i class="fa fa-bars"></i>
+                    </button>
+
+                    <!-- Topbar Search -->
+                    <form
+                        class="d-none d-sm-inline-block form-inline mr-auto ml-md-3 my-2 my-md-0 mw-100 navbar-search">
+                        <div class="input-group">
+                            <input type="text" class="form-control bg-light border-0 small" placeholder="Search for..."
+                                aria-label="Search" aria-describedby="basic-addon2">
+                            <div class="input-group-append">
+                                <button class="btn btn-primary" type="button">
+                                    <i class="fas fa-search fa-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Topbar Navbar -->
+                    <ul class="navbar-nav ml-auto">
+
+                        <!-- Nav Item - Search Dropdown (Visible Only XS) -->
+                        <li class="nav-item dropdown no-arrow d-sm-none">
+                            <a class="nav-link dropdown-toggle" href="#" id="searchDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <i class="fas fa-search fa-fw"></i>
+                            </a>
+                            <!-- Dropdown - Messages -->
+                            <div class="dropdown-menu dropdown-menu-right p-3 shadow animated--grow-in"
+                                aria-labelledby="searchDropdown">
+                                <form class="form-inline mr-auto w-100 navbar-search">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control bg-light border-0 small"
+                                            placeholder="Search for..." aria-label="Search"
+                                            aria-describedby="basic-addon2">
+                                        <div class="input-group-append">
+                                            <button class="btn btn-primary" type="button">
+                                                <i class="fas fa-search fa-sm"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </li>
+
+
+                        <!-- Nav Item - User Information -->
+                        <li class="nav-item dropdown no-arrow">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <span class="mr-2 d-none d-lg-inline text-gray-600 small">Sarah Zulkarnin</span>
+                                <img class="img-profile rounded-circle" src="img/undraw_profile.svg">
+                            </a>
+                            <!-- Dropdown - User Information -->
+                            <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
+                                aria-labelledby="userDropdown">
+                                <a class="dropdown-item" href="profile.html">
+                                    <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Profile
+                                </a>
+                                <a class="dropdown-item" href="activity.html">
+                                    <i class="fas fa-list fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Activity Log
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="login.html" data-toggle="modal"
+                                    data-target="#logoutModal">
+                                    <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Logout
+                                </a>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </nav>
+                <!-- End of Topbar -->
+
+                <div class="container-fluid">
+
+                    <h3 class="mb-4 text-gray-800">Non-Fiction Collection</h3>
+
+                    <div class="book-grid-modern">
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF1.jpg">
+                            <h5 class="book-title">Sapiens: A Brief History</h5>
+                            <p class="book-desc">A groundbreaking narrative of humanity's creation and evolution.</p>
+                            <a href="reservation.html?book=bookNF1" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF2.jpg">
+                            <h5 class="book-title">Educated: A Memoir</h5>
+                            <p class="book-desc">One woman's quest for knowledge after leaving her survivalist family.
+                            </p>
+                            <a href="reservation.html?book=bookNF2" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF3.jpg">
+                            <h5 class="book-title">Atomic Habits</h5>
+                            <p class="book-desc">An easy and proven way to build good habits and break bad ones.</p>
+                            <a href="reservation.html?book=bookNF3" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF4.jpg">
+                            <h5 class="book-title">The Body Keeps Score</h5>
+                            <p class="book-desc">Brain, mind, and body in the healing of trauma.</p>
+                            <a href="reservation.html?book=bookNF4" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF5.jpg">
+                            <h5 class="book-title">Thinking, Fast and Slow</h5>
+                            <p class="book-desc">The two systems that drive the way we think and decide.</p>
+                            <a href="reservation.html?book=bookNF5" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF6.jpg">
+                            <h5 class="book-title">Becoming</h5>
+                            <p class="book-desc">The intimate, powerful, and inspiring memoir by Michelle Obama.</p>
+                            <a href="reservation.html?book=bookNF6" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF7.jpg">
+                            <h5 class="book-title">The Psychology of Money</h5>
+                            <p class="book-desc">Timeless lessons on wealth, greed, and happiness.</p>
+                            <a href="reservation.html?book=bookNF7" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF8.jpg">
+                            <h5 class="book-title">Why We Sleep</h5>
+                            <p class="book-desc">Unlocking the power of sleep and dreams for a healthier life.</p>
+                            <a href="reservation.html?book=bookNF8" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF9.png">
+                            <h5 class="book-title">Deep Work</h5>
+                            <p class="book-desc">Rules for focused success in a distracted world.</p>
+                            <a href="reservation.html?book=bookNF9" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF10.png">
+                            <h5 class="book-title">Quiet</h5>
+                            <p class="book-desc">The power of introverts in a world that can't stop talking.</p>
+                            <a href="reservation.html?book=bookNF10" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF11.png">
+                            <h5 class="book-title">Outliers</h5>
+                            <p class="book-desc">The story of success and what makes high-achievers different.</p>
+                            <a href="reservation.html?book=bookNF11" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                        <div class="book-item">
+                            <img src="img/non-fiction/bookNF12.png">
+                            <h5 class="book-title">Start with Why</h5>
+                            <p class="book-desc">How great leaders inspire everyone to take action.</p>
+                            <a href="reservation.html?book=bookNF12" class="btn-reserve">Reserve Now</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Footer -->
+                <footer class="sticky-footer bg-white">
+                    <div class="container my-auto">
+                        <div class="copyright text-center my-auto">
+                            <span>Copyright &copy; 2025 Moonshelf Library</span>
+                        </div>
+                    </div>
+                </footer>
+                <!-- End of Footer -->
+
+            </div>
+            <!-- End of Content Wrapper -->
+
+        </div>
+        <!-- End of Page Wrapper -->
+
+        <!-- Scroll to Top Button-->
+        <a class="scroll-to-top rounded" href="#page-top">
+            <i class="fas fa-angle-up"></i>
+        </a>
+
+        <!-- Logout Modal-->
+        <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                        <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                        <a class="btn btn-primary" href="login.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap core JavaScript-->
+        <script src="vendor/jquery/jquery.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Core plugin JavaScript-->
+        <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+
+        <!-- Custom scripts for all pages-->
+        <script src="js/sb-admin-2.min.js"></script>
+
+        <!-- Page level plugins -->
+        <script src="vendor/chart.js/Chart.min.js"></script>
+
+        <!-- Page level custom scripts -->
+        <script src="js/demo/chart-area-demo.js"></script>
+        <script src="js/demo/chart-pie-demo.js"></script>
+
+</body>
+
+</html>
